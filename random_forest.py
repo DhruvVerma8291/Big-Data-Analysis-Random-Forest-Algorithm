@@ -122,7 +122,7 @@ class RandomForest:
         )
         return final_predictions
 
-data = load_wine()
+data = load_wine() # Using wine dataset which consist of atleat 10 features
 wine = pd.DataFrame(data.data, columns=data.feature_names)
 x = data.data
 y = data.target
